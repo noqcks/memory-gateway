@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "personal-memory": {
+      "type": "http",
+      "url": "${MEMORY_GATEWAY_URL}/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PERSONAL_MEMORY_GATEWAY_TOKEN}"
+      }
+    }
+  }
+}

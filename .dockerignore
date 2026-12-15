@@ -1,0 +1,23 @@
+# Keep Docker build context minimal and ensure local secrets/caches never enter builds.
+.git
+.gitignore
+target
+infra
+docs
+tests
+README.md
+
+# Local secrets and runtime artifacts
+.env
+.env.*
+memory-gateway.config.json
+tokens.json
+*.secret
+*.pem
+*.key
+*.duckdb
+*.duckdb.wal
+*.parquet
+.cache
+data
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "gatewayUrl": "https://memory-gateway.example.workers.dev",
+  "customDomain": "",
+  "alchemyProfile": "default",
+  "stateStore": "local",
+  "stackName": "MemoryGateway",
+  "workerName": "memory-gateway",
+  "bucketName": "memory-gateway-store",
+  "stateWorkerName": "memory-gateway-state",
+  "enableObservability": false
+}

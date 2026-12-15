@@ -1,0 +1,28 @@
+# Rust build artifacts (Cargo.lock is tracked intentionally for reproducible --locked binary builds)
+/target
+
+# Secrets and local configuration (NEVER commit real tokens, personal domains, or R2 keys)
+.env
+.env.*
+!.env.example
+memory-gateway.config.json
+tokens.json
+mcp_config.json
+*.secret
+*.pem
+*.key
+
+# Local ephemeral DuckDB caches and test logs
+*.duckdb
+*.duckdb.wal
+*.parquet
+.cache/
+data/
+
+# Alchemy / JS / TS
+infra/node_modules/
+infra/.alchemy/
+infra/dist/
+
+# macOS
+.DS_Store

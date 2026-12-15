@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "personal-memory": {
+      "url": "https://memory-gateway.example.workers.dev/mcp",
+      "serverUrl": "https://memory-gateway.example.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_ANTIGRAVITY_LOCAL_TOKEN"
+      }
+    }
+  }
+}

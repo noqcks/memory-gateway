@@ -1,0 +1,22 @@
+{
+  "name": "memory-gateway-infra",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun run test/stack-plan.test.ts && bun run test/gateway-forward.test.ts",
+    "plan": "bun run scripts/alchemy-cli.ts plan",
+    "deploy": "bun run scripts/alchemy-cli.ts deploy",
+    "destroy": "bun run scripts/alchemy-cli.ts destroy"
+  },
+  "dependencies": {
+    "@alchemy.run/cloudflare": "latest",
+    "@effect/platform-bun": "latest",
+    "@effect/platform-node": "latest",
+    "alchemy": "latest",
+    "effect": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

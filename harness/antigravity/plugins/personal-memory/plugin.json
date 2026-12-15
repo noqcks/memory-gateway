@@ -1,0 +1,5 @@
+{
+  "name": "personal-memory",
+  "description": "Shared personal project memory harness (Claude Projects feel) backed by personal-memory-gateway over Streamable HTTP MCP.",
+  "disabled": true
+}
